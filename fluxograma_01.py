@@ -1,0 +1,13 @@
+nome = input("informe seu nome")
+email = input("informe seu email")
+cpf = input("informe seu cpf")
+telefone = input("informe seu telefone")
+idade = int(input("informe sua idade"))
+altura = float(input("informe sua altura"))
+
+print(f"nome : {nome} tipo : {type(nome)}")
+print(f"email : {email} tipo : {type(email)}")
+print(f"cpf : {cpf} tipo : {type(cpf)}")
+print(f"telefone : {telefone} tipo : {type(telefone)}")
+print(f"idade : {idade} tipo : {type(idade)}")
+print(f"altura : {altura} tipo : {type(altura)}")
